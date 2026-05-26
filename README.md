@@ -7,7 +7,7 @@ The core objective of this project was not just to satisfy academic requirements
 ---
 
 ## 🖼️ Project Cover
-![Project Cover](cover.jbg)
+![Project Cover](cover.jpg)
 
 ---
 
